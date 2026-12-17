@@ -2,22 +2,6 @@
 
 Design and implementation of a redundant, secure, and scalable multi-VLAN campus network in **Huawei eNSP** using **Smart Link**, **Monitor Link**, **GVRP**, **Inter-VLAN Routing**, **ACLs**, and **NAT** (Static NAT + Easy IP).
 
-**Institution:** Mehran University of Engineering and Technology (MUET), Jamshoro  
-**Department:** BS-Cyber Security  
-**Subject:** Network Protocol & Architecture (Practical) — Open-Ended Lab  
-**Submitted To:** Sir Engr. Mohsin Shaikh
-
----
-
-## Team Members
-
-| Name | Roll Number |
-| :--- | :--- |
-| Farman Ali | `22BSCYS017` |
-| Bilawal Ali | `22BSCYS002` |
-| Sagar Ali | `22BSCYS049` |
-| Abdul Raqeeb | `22BSCYS050` |
-
 ---
 
 ## Project Overview
